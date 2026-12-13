@@ -8,6 +8,13 @@ routing and accounting logic can be tested without mocking HTTP.
 
 Built as a portfolio demonstration (no proprietary code or employer data involved).
 
+## Watch the 2-minute walkthrough
+
+The cache bug below, explained out loud: the problem, the one-line fix, and the test that proved
+it — narrated, ~2 min, sound on.
+
+https://github.com/user-attachments/assets/585bd284-b5bd-4f67-b075-f4106cef9355
+
 ## What it demonstrates
 
 - **Token bucket rate limiting per API key**, with the check-and-consume step under a single
