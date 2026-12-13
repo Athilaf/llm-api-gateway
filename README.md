@@ -13,7 +13,14 @@ Built as a portfolio demonstration (no proprietary code or employer data involve
 The cache bug below, explained out loud: the problem, the one-line fix, and the test that proved
 it — narrated, ~2 min, sound on.
 
+https://github.com/user-attachments/assets/2febe04f-77fa-424a-97ff-3f30b35e07f7
+
+<details>
+<summary>Assista em português</summary>
+
 https://github.com/user-attachments/assets/585bd284-b5bd-4f67-b075-f4106cef9355
+
+</details>
 
 ## What it demonstrates
 
